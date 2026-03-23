@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShortsMaker AI - Zmień YouTube w Shortsy</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: #1e293b;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+        input[type="text"] {
+            width: 90%;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #334155;
+            background-color: #0f172a;
+            color: white;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        button {
+            background-color: #38bdf8;
+            color: #0f172a;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #0ea5e9;
+        }
+        #loading {
+            display: none;
+            margin-top: 20px;
+            color: #38bdf8;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>ShortsMaker AI ✂️</h1>
+        <p>Wklej link do długiego filmu na YouTube, a nasza AI wygeneruje z niego viralowego Shorta w kilka minut!</p>
+        
+        <input type="text" id="youtubeLink" placeholder="https://www.youtube.com/watch?v=...">
+        <button onclick="generateShort()">Stwórz Shorta (Magia AI)</button>
+
+        <div id="loading">🚀 Sztuczna inteligencja analizuje wideo... Proszę czekać.</div>
+    </div>
+
+    <script>
+        function generateShort() {
+            const link = document.getElementById('youtubeLink').value;
+            const loadingText = document.getElementById('loading');
+            
+            if(link === "") {
+                alert("Najpierw wklej link do YouTube!");
+                return;
+            }
+
+            // Pokaż animację ładowania
+            loadingText.style.display = "block";
+
+            // Tutaj w przyszłości podepniemy nasz silnik w Pythonie,
+            // na razie symulujemy, że coś się dzieje :)
+            setTimeout(() => {
+                alert("Na ten moment to tylko wygląd strony! Zaraz podepniemy pod to prawdziwy silnik AI.");
+                loadingText.style.display = "none";
+            }, 3000);
+        }
+    </script>
+
+</body>
+</html>
